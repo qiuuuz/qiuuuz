@@ -1,176 +1,119 @@
 <div align="center">
+  <img src="./assets/orange-ascii-header.svg" alt="Fikri Alhaqqi — orange gradient ASCII header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=header&text=Fikri%20Alhaqqi&fontSize=48&fontColor=ffffff&fontAlignY=38" alt="Fikri Alhaqqi" width="100%"/>
+  <h1>Hi, I'm Fikri Alhaqqi 👋</h1>
+  <p><strong>Informatics Engineering student · Full-stack web developer · Roblox game developer</strong></p>
+  <p>Interested in Data &amp; AI, creative technology, and building useful products.</p>
 
-# Hi there, I'm Fikri Alhaqqi 👋
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=70A5FD&center=true&vCenter=true&width=480&lines=Informatics+Engineering+Student;Full-Stack+Web+Developer;Roblox+Game+Developer;Data+%26+AI+Enthusiast)](https://git.io/typing-svg)
-
-[![GitHub followers](https://img.shields.io/github/followers/qiuuuz?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://github.com/qiuuuz)
-[![GitHub User's stars](https://img.shields.io/github/stars/qiuuuz?style=for-the-badge&logo=github&color=0891b2&labelColor=1c1917)](https://github.com/qiuuuz)
-[![Profile Views](https://komarev.com/ghpvc/?username=qiuuuz&style=for-the-badge&color=blueviolet)](https://github.com/qiuuuz)
-
+  <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/github/followers/qiuuuz?logo=github&style=for-the-badge&color=F97316&labelColor=171717" alt="GitHub followers" /></a>
+  <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/github/stars/qiuuuz?style=for-the-badge&logo=github&color=FB923C&labelColor=171717" alt="GitHub stars" /></a>
+  <a href="https://github.com/qiuuuz"><img src="https://komarev.com/ghpvc/?username=qiuuuz&style=for-the-badge&color=EA580C" alt="Profile views" /></a>
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-<img align="right" width="220" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWl0MjMzaDlkdW9objN5amkwNm5qcWt6ODl3OXNvOWhmbzlteWxlOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZnYDpTpDKrhf4RwQ7R/giphy.gif" alt="Coding animation"/>
+I'm an Informatics Engineering student at **Universitas Muhammadiyah Riau** in Pekanbaru, Indonesia. I build full-stack web applications and Roblox games, and I also have experience in graphic design and video editing. I enjoy hackathons, student organizations, and creating technology that makes a positive impact.
 
-I'm an Informatics Engineering student at **Universitas Muhammadiyah Riau**, based in Pekanbaru, Indonesia. I build end-to-end projects across **full-stack web development** and **game development**, backed by experience in graphic design and video editing. I'm especially interested in **Data and Artificial Intelligence**, and I enjoy hackathons, student organizations, and creating solutions that make an impact.
+## Featured Projects
 
-<br clear="both"/>
+### [FIXTRACK](https://github.com/qiuuuz/FIXTRACK) · Hackathon Project
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-[![Languages and frameworks](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,py,fastapi,cpp,lua&perline=6)](https://skillicons.dev)
-
-**Tools & Platforms**
-
-[![Tools and platforms](https://skillicons.dev/icons?i=mysql,sqlite,git,vite,robloxstudio,arduino,gcp,notion&perline=8)](https://skillicons.dev)
-
-![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logo=labview&logoColor=black)
-
-**Creative & Design**
-
-![After Effects](https://img.shields.io/badge/After_Effects-1F1F5F?style=for-the-badge)
-![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge)
-![Alight Motion](https://img.shields.io/badge/Alight_Motion-111111?style=for-the-badge)
-![3D Modeling](https://img.shields.io/badge/3D_Modeling-8B5CF6?style=for-the-badge)
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-### 🔧 [FIXTRACK](https://github.com/qiuuuz/FIXTRACK) · Hackathon Project
-
-A public facility reporting portal: residents submit reports, government staff review and prioritize them, and everyone can track the status of their follow-up. [**Live Demo**](https://fixtrack-ochre.vercel.app)
+A public-facility reporting portal where residents submit reports, government staff review and prioritize them, and everyone can follow the response. [**Live demo**](https://fixtrack-ochre.vercel.app)
 
 - Separate resident and admin dashboards with role-based access
 - Photo attachments, status workflow, and action history
 - Session authentication with Argon2 and CSRF protection
-- Experimental Arduino UNO Q priority indicator (not yet verified on hardware)
+- Experimental Arduino UNO Q priority indicator; hardware testing is pending
 
 `React` `TypeScript` `Vite` `Tailwind CSS` `FastAPI` `SQLAlchemy` `SQLite`
 
-### 🪴 [Planova](https://github.com/qiuuuz/Planova)
+### [Planova](https://github.com/qiuuuz/Planova)
 
-A Notion-inspired productivity workspace that brings tasks, notes, finances, documents, and analytics together.
+A Notion-inspired productivity workspace for tasks, notes, finances, documents, and analytics.
 
-- Task management with board and table views, custom properties, and a command menu
+- Board and table task views, custom properties, and a command menu
 - Block-based note editor
 - Income, expense, and budget tracking with analytics charts
 - Document storage and Google sign-in
 
 `Laravel 10` `PHP` `Blade` `Tailwind CSS` `React` `Chart.js` `Anime.js` `Vite`
 
----
+## Tech Stack
 
-## 💼 Experience
+<div align="center">
+  <p><strong>Languages &amp; frameworks</strong></p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,py,fastapi,cpp,lua&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, PHP, Laravel, Python, FastAPI, C++, Lua" />
+
+  <p><strong>Tools &amp; platforms</strong></p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,vite,robloxstudio,arduino,gcp,notion&perline=8" alt="MySQL, SQLite, Git, Vite, Roblox Studio, Arduino, Google Cloud, Notion" />
+
+  <p><strong>Also experienced with</strong></p>
+  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge" alt="Luau" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
+  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logo=labview&logoColor=black" alt="LabVIEW" />
+</div>
+
+### Creative Tools
+
+After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
+
+## Experience
 
 | Role | Period | Highlights |
 | :--- | :--- | :--- |
-| **Freelance Game Developer**, Roblox (Remote) | Jul 2025 – Aug 2026 | Designed and built interactive experiences end-to-end: gameplay systems, level design, and Luau scripting |
-| **Freelance Graphic Designer & Video Editor**, Pekanbaru | Dec 2023 – Sep 2024 | Produced graphic design, video, and motion graphics content for events and social media |
+| **Freelance Game Developer**, Roblox · Remote | Jul 2025 – Aug 2026 | Built interactive experiences end to end, including gameplay systems, level design, and Luau scripting. |
+| **Freelance Graphic Designer & Video Editor**, Pekanbaru | Dec 2023 – Sep 2024 | Produced graphic, video, and motion-graphics content for events and social media. |
 
----
+## Education
 
-## 🎓 Education
-
-**Bachelor's Degree in Informatics Engineering**, Universitas Muhammadiyah Riau<br/>
+**Bachelor's Degree in Informatics Engineering** · Universitas Muhammadiyah Riau  
 Faculty of Computer Science · Sep 2025 – Present · GPA **3.93 / 4.00**
 
-**Science Major**, Madrasah Aliyah Yasmi<br/>
-Jun 2022 – Jun 2025 · Final Grade **94.2 / 100**
+**Science Major** · Madrasah Aliyah Yasmi  
+Jun 2022 – Jun 2025 · Final grade **94.2 / 100**
 
----
-
-## 🤝 Leadership & Organizations
+## Leadership & Organizations
 
 - **Member**, Informatics Engineering Student Association (HM-TIF) · 2025 – Present
-- **Committee Member**, New Student Orientation Program, Informatics Engineering · 2025 – Present
+- **Committee Member**, Informatics Engineering New Student Orientation · 2025 – Present
 
----
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=qiuuuz&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5" height="165" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=qiuuuz&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+</div>
 
-<img src="https://streak-stats.demolab.com?user=qiuuuz&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5" height="165" alt="GitHub streak"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=qiuuuz&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=true" height="165" alt="Top languages"/>
+## Contribution Snake
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qiuuuz/qiuuuz/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/qiuuuz/qiuuuz/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+  </picture>
+</div>
+## Current Focus
+
+| | |
+| :--- | :--- |
+| 🎓 Studying | Informatics Engineering |
+| 💻 Building | Full-stack web apps and interactive game experiences |
+| 🔭 Exploring | Data and Artificial Intelligence |
+| 💬 Ask me about | Laravel, React, Roblox (Luau), motion graphics |
+| 🌏 Languages | Indonesian (native), English (professional working; DET 115) |
+
+## Connect With Me
+
+<div align="center">
+  <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/fikry-al-haqqi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Fikryalhaqqi@gmail.com"><img src="https://img.shields.io/badge/Email-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
 ---
-
-## 📈 Contribution Graph
-
 <div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=qiuuuz&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qiuuuz/qiuuuz/output/github-contribution-grid-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/qiuuuz/qiuuuz/output/github-contribution-grid-snake.svg" alt="Snake animation"/>
-</picture>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```text
-🎓 Studying      Informatics Engineering
-💻 Building      Full-stack web apps and interactive game experiences
-🔭 Exploring     Data and Artificial Intelligence
-💬 Ask me about  Laravel, React, Roblox (Luau), Motion Graphics
-🌏 Languages     Indonesian (Native), English (Professional Working, DET 115)
-```
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qiuuuz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fikry-al-haqqi)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Fikryalhaqqi@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Random Dev Quote
-
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" alt="Footer" width="100%"/>
-
-**Keep learning. Keep building.** 🚀
-
+  <img src="./assets/orange-ascii-footer.svg" alt="Keep learning. Keep building." width="100%" />
 </div>
