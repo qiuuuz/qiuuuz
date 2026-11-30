@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Fikri Alhaqqi — orange ASCII style header</title>
-  <desc id="desc">A static terminal-inspired banner with an orange gradient and developer profile text.</desc>
+  <title id="title">Orange ASCII style developer profile header</title>
+  <desc id="desc">A static terminal-inspired banner with an orange gradient.</desc>
   <defs>
     <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fb923c" />
@@ -17,9 +17,10 @@
   <rect x="8" y="8" width="1184" height="244" rx="20" fill="url(#wash)" stroke="url(#orange)" stroke-width="3" />
   <path d="M10 208 H1190" stroke="url(#orange)" stroke-width="1" opacity=".45" />
   <text x="54" y="48" fill="#fdba74" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3">+--------------------------------------------------------------+</text>
-  <text x="54" y="76" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5">|  DEVELOPER PROFILE  /  PEKANBARU, INDONESIA                    |</text>
-  <text x="54" y="148" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="54" font-weight="700" letter-spacing="2">&gt; FIKRI ALHAQQI_</text>
-  <text x="54" y="183" fill="#fed7aa" font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="1">FULL-STACK  //  ROBLOX  //  DATA &amp; AI</text>
+  <text x="54" y="76" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5">|  DEVELOPER PROFILE  /  OPEN SOURCE                           |</text>
+  <text x="54" y="148" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="52" font-weight="700" letter-spacing="2">&gt; qiuuuz_</text>
+  <text x="54" y="183" fill="#fed7aa" font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="1">FULL-STACK  //  GAME DEV  //  DATA &amp; AI</text>
   <text x="54" y="234" fill="#fb923c" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3">+--------------------------------------------------------------+</text>
   <text x="1024" y="76" fill="#fdba74" font-family="Consolas, 'Courier New', monospace" font-size="15" opacity=".8">[ 01 ]</text>
 </svg>
+
