@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/orange-ascii-header.svg" alt="Orange gradient developer profile banner" width="100%" />
 
-  <h1>Hii, im Qiuuuzzzzz 👋</h1>
+  <h1>Hii, im Qiuuuzz 👋</h1>
   <p><strong>Full-stack developer Junior · Game developer S · CySec Enthusiast · Data &amp; AI</strong></p>
 
   <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/github/followers/qiuuuz?logo=github&style=for-the-badge&color=F97316&labelColor=171717" alt="GitHub followers" /></a>
