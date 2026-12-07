@@ -2,7 +2,7 @@
   <img src="./assets/orange-ascii-header.svg" alt="Orange gradient developer profile banner" width="100%" />
 
   <h1>Hii, im Qiuuuzz 👋</h1>
-  <p><strong>Full-stack developer Junior · Game developer S · CySec Enthusiast · Data &amp; AI</strong></p>
+  <p><strong>Full-Stack Developer · AI Agent Tooling · 3D Web &amp; Game Dev · Data &amp; AI · CySec Enthusiast</strong></p>
 
   <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/github/followers/qiuuuz?logo=github&style=for-the-badge&color=F97316&labelColor=171717" alt="GitHub followers" /></a>
   <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/github/stars/qiuuuz?style=for-the-badge&logo=github&color=FB923C&labelColor=171717" alt="GitHub stars" /></a>
@@ -13,20 +13,31 @@
 
 ## About
 
-I build full-stack web applications and interactive game experiences. I also enjoy creative work in graphic design and video editing, and I'm exploring data and artificial intelligence.
+I build full-stack web applications, interactive 3D web &amp; game experiences, and AI agent tooling. I also enjoy creative work in graphic design and video editing, while exploring data, artificial intelligence, and cybersecurity.
 
 ## Featured Projects
 
-### [FIXTRACK](https://github.com/qiuuuz/FIXTRACK)
+### [writie](https://github.com/qiuuuz/writie)
 
-A public-facility reporting platform where people submit reports, staff review and prioritize them, and everyone can follow the response.
+A professor-grade AI Agent Skills &amp; native plugin suite for scholarly research across Antigravity, Claude Code, Codex, Cursor, and OpenCode.
 
-- Separate user and admin dashboards with role-based access
-- Photo attachments, status workflow, and action history
-- Session authentication with Argon2 and CSRF protection
-- Experimental hardware priority indicator
+- 7 specialist academic skills covering literature review, research mentoring, thesis/dissertation writing, journal publishing, grants/PKM, and policy briefs
+- Zero-dependency Python 3 verification CLIs for real DOI &amp; retraction checks (OpenAlex, Crossref, Retraction Watch, PubMed, arXiv, World Bank/BPS)
+- Automated statistical consistency auditing (`statcheck`-style p-value recomputation) and anti-AI-slop formatting checks
+- Multi-environment publishing across Word (`.docx`), Quarto, LaTeX, and Typst, paired with an interactive Three.js 3D web showcase
 
-React · TypeScript · Vite · Tailwind CSS · FastAPI · SQLAlchemy · SQLite
+Python · Three.js · GSAP · Quarto · LaTeX · Typst · OpenAlex / Crossref
+
+### [BlocoreX](https://github.com/qiuuuz/miladitfest-19_Gila_Kamu-)
+
+A civic community discovery &amp; local event registration platform for Pekanbaru supporting **SDG 11 (Sustainable Cities and Communities)**.
+
+- Scroll-driven 3D spatial city tour from Indonesia down to Pekanbaru built with Three.js, React Three Fiber, GSAP ScrollTrigger, and Lenis
+- Interactive Leaflet city map &amp; curated directory spanning 8 interest categories and 11 Pekanbaru districts
+- Unified single-portal authentication with role-based access (`member`, `community_admin`, `moderator`, `admin`, `developer`) and realtime cross-tab sync
+- Minimum-data event &amp; open-gate registration aligned with Indonesia's UU PDP
+
+Next.js · React · TypeScript · Tailwind CSS · Three.js · Leaflet · Laravel · MySQL · Supabase
 
 ### [Planova](https://github.com/qiuuuz/Planova)
 
@@ -39,16 +50,31 @@ A productivity workspace for tasks, notes, finances, documents, and analytics.
 
 Laravel · PHP · Blade · Tailwind CSS · React · Chart.js · Anime.js · Vite
 
+### [FIXTRACK](https://github.com/qiuuuz/FIXTRACK)
+
+A public-facility reporting platform where people submit reports, staff review and prioritize them, and everyone can follow the response.
+
+- Separate user and admin dashboards with role-based access
+- Photo attachments, status workflow, and action history
+- Session authentication with Argon2 and CSRF protection
+- Experimental hardware priority indicator
+
+React · TypeScript · Vite · Tailwind CSS · FastAPI · SQLAlchemy · SQLite
+
 ## Tech Stack
 
 <div align="center">
   <p><strong>Languages &amp; frameworks</strong></p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,py,fastapi,cpp,lua&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind, PHP, Laravel, Python, FastAPI, C++, Lua" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs,php,laravel,py,fastapi,cpp,lua&perline=7" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Three.js, PHP, Laravel, Python, FastAPI, C++, Lua" />
 
   <p><strong>Tools &amp; platforms</strong></p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,vite,arduino,gcp,notion&perline=7" alt="MySQL, SQLite, Git, Vite, Arduino, Google Cloud, Notion" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase,git,vite,latex,arduino,gcp,notion&perline=5" alt="MySQL, PostgreSQL, SQLite, Supabase, Git, Vite, LaTeX, Arduino, Google Cloud, Notion" />
 
   <p><strong>Also used</strong></p>
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Quarto-75AADB?style=for-the-badge&logo=quarto&logoColor=white" alt="Quarto" />
+  <img src="https://img.shields.io/badge/Typst-239DAD?style=for-the-badge&logo=typst&logoColor=white" alt="Typst" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
   <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
   <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=for-the-badge&logo=labview&logoColor=black" alt="LabVIEW" />
@@ -60,9 +86,10 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
 
 ## Areas of Interest
 
-- Full-stack web applications
-- Game development, gameplay systems, and scripting
-- Data and artificial intelligence
+- Full-stack web applications &amp; civic-tech platforms
+- AI agent skills, research automation, and deterministic verification tooling
+- Interactive 3D web experiences, game development, and scripting
+- Data, artificial intelligence, and cybersecurity
 - Graphic design, video editing, and motion graphics
 
 ## GitHub Stats
@@ -83,9 +110,10 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
 
 ## Currently Exploring
 
-- Building polished full-stack products
-- Interactive game experiences
-- Practical uses of data and AI
+- AI agent skills &amp; deterministic verification workflows
+- Interactive 3D web experiences with Three.js, WebGL, and GSAP
+- Building polished full-stack &amp; civic-tech products
+- Practical uses of data, AI, and cybersecurity
 
 ## Connect
 
@@ -98,5 +126,3 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
 <div align="center">
   <img src="./assets/orange-ascii-footer.svg" alt="Keep learning. Keep building." width="100%" />
 </div>
-
-
