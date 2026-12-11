@@ -28,7 +28,7 @@ A professor-grade AI Agent Skills &amp; native plugin suite for scholarly resear
 
 Python · Three.js · GSAP · Quarto · LaTeX · Typst · OpenAlex / Crossref
 
-### [BlocoreX](https://github.com/qiuuuz/miladitfest-19_Gila_Kamu-)
+### [BlocoreX - Hackathon](https://github.com/qiuuuz/miladitfest-19_Gila_Kamu-)
 
 A civic community discovery &amp; local event registration platform for Pekanbaru supporting **SDG 11 (Sustainable Cities and Communities)**.
 
