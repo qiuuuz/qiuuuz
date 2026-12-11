@@ -50,7 +50,7 @@ A productivity workspace for tasks, notes, finances, documents, and analytics.
 
 Laravel · PHP · Blade · Tailwind CSS · React · Chart.js · Anime.js · Vite
 
-### [FIXTRACK](https://github.com/qiuuuz/FIXTRACK)
+### [FIXTRACK-Hackathon](https://github.com/qiuuuz/FIXTRACK)
 
 A public-facility reporting platform where people submit reports, staff review and prioritize them, and everyone can follow the response.
 
