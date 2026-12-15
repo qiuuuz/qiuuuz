@@ -9,7 +9,7 @@
   <a href="https://github.com/qiuuuz"><img src="https://komarev.com/ghpvc/?username=qiuuuz&style=for-the-badge&color=EA580C" alt="Profile views" /></a>
 </div>
 
----
+--------------
 
 ## About
 
