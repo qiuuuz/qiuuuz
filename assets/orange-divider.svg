@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#292524" stop-opacity="0" />
+      <stop offset="12%" stop-color="#44403c" stop-opacity="0.8" />
+      <stop offset="88%" stop-color="#44403c" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#292524" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fb923c" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .pulse {
+      stroke-dasharray: 140 1060;
+      animation: travel 6s linear infinite;
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none !important; }
+    }
+  </style>
+
+  <!-- Base Track Line -->
+  <line x1="0" y1="10" x2="1200" y2="10" stroke="url(#trackGrad)" stroke-width="1" />
+
+  <!-- Animated Signal Pulse -->
+  <line class="pulse" x1="0" y1="10" x2="1200" y2="10" stroke="url(#pulseGrad)" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Minimal Git-Track Center Ticks -->
+  <line x1="572" y1="10" x2="628" y2="10" stroke="#f97316" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+  <circle cx="562" cy="10" r="2.5" fill="#141210" stroke="#78716c" stroke-width="1.2" />
+  <circle cx="638" cy="10" r="2.5" fill="#141210" stroke="#78716c" stroke-width="1.2" />
+</svg>

@@ -9,7 +9,7 @@
   <a href="https://github.com/qiuuuz"><img src="https://komarev.com/ghpvc/?username=qiuuuz&style=for-the-badge&color=EA580C" alt="Profile views" /></a>
 </div>
 
---------------
+<img src="./assets/orange-divider.svg" alt="" width="100%" />
 
 ## About
 
@@ -92,6 +92,8 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
 - Data, artificial intelligence, and cybersecurity
 - Graphic design, video editing, and motion graphics
 
+<img src="./assets/orange-divider.svg" alt="" width="100%" />
+
 ## GitHub Stats
 
 <div align="center">
@@ -121,7 +123,7 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
   <a href="https://github.com/qiuuuz"><img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </div>
 
----
+<img src="./assets/orange-divider.svg" alt="" width="100%" />
 
 <div align="center">
   <img src="./assets/orange-ascii-footer.svg" alt="Keep learning. Keep building." width="100%" />

@@ -1,26 +1,245 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-  <title id="title">Orange ASCII style developer profile header</title>
-  <desc id="desc">A static terminal-inspired banner with an orange gradient.</desc>
-  <defs>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#fb923c" />
-      <stop offset="52%" stop-color="#f97316" />
-      <stop offset="100%" stop-color="#facc15" />
-    </linearGradient>
-    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#431407" />
-      <stop offset="55%" stop-color="#1c1917" />
-      <stop offset="100%" stop-color="#292524" />
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="260" rx="24" fill="#111113" />
-  <rect x="8" y="8" width="1184" height="244" rx="20" fill="url(#wash)" stroke="url(#orange)" stroke-width="3" />
-  <path d="M10 208 H1190" stroke="url(#orange)" stroke-width="1" opacity=".45" />
-  <text x="54" y="48" fill="#fdba74" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3">+--------------------------------------------------------------+</text>
-  <text x="54" y="76" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="15" letter-spacing="1.5">|  DEVELOPER PROFILE  /  OPEN SOURCE                           |</text>
-  <text x="54" y="148" fill="url(#orange)" font-family="Consolas, 'Courier New', monospace" font-size="52" font-weight="700" letter-spacing="2">&gt; qiuuuz_</text>
-  <text x="54" y="183" fill="#fed7aa" font-family="Consolas, 'Courier New', monospace" font-size="17" letter-spacing="1">FULL-STACK  //  GAME DEV  //  DATA &amp; AI</text>
-  <text x="54" y="234" fill="#fb923c" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="3">+--------------------------------------------------------------+</text>
-  <text x="1024" y="76" fill="#fdba74" font-family="Consolas, 'Courier New', monospace" font-size="15" opacity=".8">[ 01 ]</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">qiuuuz — Full-Stack, 3D Web &amp; AI Tooling</title>
+  <desc id="desc">Developer profile banner featuring a warm-obsidian code editor window for qiuuuz.</desc>
 
+  <defs>
+    <!-- Base Surface -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141110" />
+      <stop offset="55%" stop-color="#0f0d0c" />
+      <stop offset="100%" stop-color="#19120d" />
+    </linearGradient>
+
+    <!-- Warm Rim Glow Behind Editor Card -->
+    <radialGradient id="editorGlow" cx="76%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#9a3412" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0f0d0c" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Editor Card Surface -->
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917" />
+      <stop offset="100%" stop-color="#141210" />
+    </linearGradient>
+
+    <!-- Border Gradients -->
+    <linearGradient id="outerBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44403c" stop-opacity="0.7" />
+      <stop offset="55%" stop-color="#292524" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#c2410c" stop-opacity="0.7" />
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.55" />
+      <stop offset="45%" stop-color="#44403c" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fb923c" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#facc15" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Engineering Blueprint Grid -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#fed7aa" stroke-width="0.6" stroke-opacity="0.045" />
+    </pattern>
+
+    <clipPath id="outerClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="18" />
+    </clipPath>
+
+    <clipPath id="editorClip">
+      <rect x="612" y="28" width="546" height="224" rx="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+    }
+    .cursor {
+      animation: blink 1.05s steps(1, end) infinite;
+    }
+    .active-row {
+      animation: rowPulse 5s ease-in-out infinite;
+    }
+    .edge-sheen {
+      stroke-dasharray: 140 440;
+      animation: traceTop 6.5s linear infinite;
+    }
+    .live-dot {
+      animation: softPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes rowPulse {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.28; }
+    }
+    @keyframes traceTop {
+      0% { stroke-dashoffset: 580; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .active-row, .edge-sheen, .live-dot { animation: none !important; }
+    }
+  </style>
+
+  <!-- Clipped Background -->
+  <g clip-path="url(#outerClip)">
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+    <rect width="1200" height="280" fill="url(#editorGlow)" />
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="18" fill="none" stroke="url(#outerBorder)" stroke-width="1.5" />
+
+  <!-- LEFT COLUMN: Identity & Focus -->
+  <g>
+    <!-- Terminal Path Eyebrow -->
+    <text x="54" y="56" fill="#78716c" class="mono" font-size="12.5" letter-spacing="0.8">~/github/<tspan fill="#fb923c">qiuuuz</tspan></text>
+
+    <!-- Display Name -->
+    <text x="52" y="132" fill="#fafaf9" class="sans" font-size="62" font-weight="700" letter-spacing="-2.2">qiuuuz<tspan fill="#f97316">.</tspan></text>
+
+    <!-- Concise Technical Positioning -->
+    <text x="54" y="168" fill="#d6d3d1" class="sans" font-size="16.5" font-weight="400">Software Engineer · Full-Stack · 3D Web · Data &amp; AI</text>
+    <text x="54" y="193" fill="#a8a29e" class="sans" font-size="14">Building web applications, interactive 3D interfaces &amp; AI systems.</text>
+
+    <!-- Subtle Tech Stack Chips -->
+    <g transform="translate(54, 218)" class="mono" font-size="11.5">
+      <rect x="0" y="0" width="96" height="26" rx="6" fill="#1c1917" stroke="#292524" stroke-width="1" />
+      <circle cx="14" cy="13" r="3" fill="#f97316" />
+      <text x="24" y="17" fill="#e7e5e4">TypeScript</text>
+
+      <rect x="106" y="0" width="76" height="26" rx="6" fill="#1c1917" stroke="#292524" stroke-width="1" />
+      <circle cx="120" cy="13" r="3" fill="#fb923c" />
+      <text x="130" y="17" fill="#e7e5e4">Python</text>
+
+      <rect x="192" y="0" width="84" height="26" rx="6" fill="#1c1917" stroke="#292524" stroke-width="1" />
+      <circle cx="206" cy="13" r="3" fill="#facc15" />
+      <text x="216" y="17" fill="#e7e5e4">Laravel</text>
+
+      <rect x="286" y="0" width="90" height="26" rx="6" fill="#1c1917" stroke="#292524" stroke-width="1" />
+      <circle cx="300" cy="13" r="3" fill="#fdba74" />
+      <text x="310" y="17" fill="#e7e5e4">Three.js</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: Elevated Code Editor Card -->
+  <g>
+    <!-- Soft Drop Shadow Plate -->
+    <rect x="618" y="36" width="542" height="222" rx="12" fill="#090706" opacity="0.7" />
+
+    <g clip-path="url(#editorClip)">
+      <rect x="612" y="28" width="546" height="224" fill="url(#cardSurface)" />
+
+      <!-- Editor Titlebar -->
+      <rect x="612" y="28" width="546" height="34" fill="#141210" />
+      <line x1="612" y1="62" x2="1158" y2="62" stroke="#292524" stroke-width="1" />
+
+      <!-- Active Tab Highlight -->
+      <rect x="678" y="28" width="122" height="34" fill="#1c1917" />
+      <line x1="678" y1="29" x2="800" y2="29" stroke="#f97316" stroke-width="2" />
+
+      <!-- Animated Subtle Specular Sheen on Editor Top Edge -->
+      <line class="edge-sheen" x1="612" y1="28.75" x2="1158" y2="28.75" stroke="url(#sheenGrad)" stroke-width="1.5" />
+
+      <!-- Active Code Line Highlight (Line 05) -->
+      <rect class="active-row" x="612" y="159" width="546" height="22" fill="#f97316" />
+
+      <!-- Editor Statusbar -->
+      <rect x="612" y="226" width="546" height="26" fill="#12100f" />
+      <line x1="612" y1="226" x2="1158" y2="226" stroke="#292524" stroke-width="1" />
+    </g>
+
+    <!-- Editor Border -->
+    <rect x="612" y="28" width="546" height="224" rx="12" fill="none" stroke="url(#cardBorder)" stroke-width="1.2" />
+
+    <!-- Window Dots (Muted Warm-Stone, Tasteful) -->
+    <circle cx="632" cy="45" r="4" fill="#44403c" />
+    <circle cx="646" cy="45" r="4" fill="#44403c" />
+    <circle cx="660" cy="45" r="4" fill="#44403c" />
+
+    <!-- Tab Filename -->
+    <text x="739" y="49" text-anchor="middle" fill="#fed7aa" class="mono" font-size="11.5">profile.ts</text>
+    <text x="1140" y="49" text-anchor="end" fill="#57534e" class="mono" font-size="11">UTF-8</text>
+
+    <!-- Code Content with Warm-Orange Syntax Palette -->
+    <g class="mono" font-size="12.5">
+      <!-- Line Numbers -->
+      <text x="630" y="88" fill="#57534e">01</text>
+      <text x="630" y="110" fill="#57534e">02</text>
+      <text x="630" y="132" fill="#57534e">03</text>
+      <text x="630" y="154" fill="#57534e">04</text>
+      <text x="630" y="176" fill="#fb923c">05</text>
+      <text x="630" y="198" fill="#57534e">06</text>
+      <text x="630" y="218" fill="#57534e">07</text>
+
+      <!-- Line 01 -->
+      <text x="662" y="88">
+        <tspan fill="#f97316">export const</tspan>
+        <tspan fill="#fafaf9"> dev </tspan>
+        <tspan fill="#78716c">= {</tspan>
+      </text>
+
+      <!-- Line 02 -->
+      <text x="662" y="110">
+        <tspan fill="#a8a29e">  handle: </tspan>
+        <tspan fill="#fed7aa">"qiuuuz"</tspan><tspan fill="#78716c">,</tspan>
+      </text>
+
+      <!-- Line 03 -->
+      <text x="662" y="132">
+        <tspan fill="#a8a29e">  role:   </tspan>
+        <tspan fill="#fed7aa">"Full-Stack &amp; 3D Web"</tspan><tspan fill="#78716c">,</tspan>
+      </text>
+
+      <!-- Line 04 -->
+      <text x="662" y="154">
+        <tspan fill="#a8a29e">  focus:  </tspan>
+        <tspan fill="#78716c">[</tspan><tspan fill="#facc15">"Full-Stack"</tspan><tspan fill="#78716c">, </tspan><tspan fill="#facc15">"WebGL"</tspan><tspan fill="#78716c">, </tspan><tspan fill="#facc15">"Data &amp; AI"</tspan><tspan fill="#78716c">],</tspan>
+      </text>
+
+      <!-- Line 05 (Active) -->
+      <text x="662" y="176">
+        <tspan fill="#fdba74">  ships:  </tspan>
+        <tspan fill="#78716c">[</tspan><tspan fill="#fb923c">"writie"</tspan><tspan fill="#78716c">, </tspan><tspan fill="#fb923c">"BlocoreX"</tspan><tspan fill="#78716c">, </tspan><tspan fill="#fb923c">"Planova"</tspan><tspan fill="#78716c">],</tspan><tspan class="cursor" fill="#facc15">█</tspan>
+      </text>
+
+      <!-- Line 06 -->
+      <text x="662" y="198">
+        <tspan fill="#a8a29e">  mode:   </tspan>
+        <tspan fill="#fed7aa">"shipping"</tspan><tspan fill="#78716c">,</tspan>
+      </text>
+
+      <!-- Line 07 -->
+      <text x="662" y="218">
+        <tspan fill="#78716c">};</tspan>
+      </text>
+    </g>
+
+    <!-- Editor Statusbar Info -->
+    <g class="mono" font-size="10.5">
+      <circle class="live-dot" cx="628" cy="239" r="3" fill="#f97316" />
+      <text x="638" y="243" fill="#a8a29e">main</text>
+      <text x="684" y="243" fill="#44403c">|</text>
+      <text x="696" y="243" fill="#78716c">TypeScript 5.x</text>
+      <text x="1142" y="243" text-anchor="end" fill="#fb923c">Ln 5, Col 44</text>
+    </g>
+  </g>
+</svg>
