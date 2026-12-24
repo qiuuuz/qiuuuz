@@ -95,8 +95,8 @@ After Effects · DaVinci Resolve · Canva · Alight Motion · 3D modeling
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=qiuuuz&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=5" height="165" alt="GitHub contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=qiuuuz&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://streak-stats.demolab.com?user=qiuuuz&locale=en&mode=daily&background=45,431407,1C1917,292524&border=F97316&stroke=44403C&ring=F97316&fire=FACC15&currStreakNum=FED7AA&sideNums=FB923C&currStreakLabel=F97316&sideLabels=FDBA74&dates=A8A29E&border_radius=10" height="165" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=qiuuuz&layout=compact&card_width=320&langs_count=5&bg_color=45,431407,1C1917,292524&border_color=F97316&border_radius=10&title_color=FB923C&text_color=FED7AA&icon_color=F97316" height="165" alt="Most used languages" />
 </div>
 
 ## Contribution Snake
