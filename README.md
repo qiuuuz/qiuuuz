@@ -26,7 +26,7 @@ A professor-grade AI Agent Skills &amp; native plugin suite for scholarly resear
 - Automated statistical consistency auditing (`statcheck`-style p-value recomputation) and anti-AI-slop formatting checks
 - Multi-environment publishing across Word (`.docx`), Quarto, LaTeX, and Typst, paired with an interactive Three.js 3D web showcase
 
-Python · Three.js · GSAP · Quarto · LaTeX · Typst · OpenAlex / Crossref
+Python · Three.js · GSAP · Quarto · LaTeX · Typst 
 
 ### [BlocoreX - Hackathon](https://github.com/qiuuuz/miladitfest-19_Gila_Kamu-)
 
